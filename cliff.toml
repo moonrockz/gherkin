@@ -36,12 +36,12 @@ commit_parsers = [
     { message = "^fix", group = "Fixed" },
     { message = "^perf", group = "Performance" },
     { message = "^refactor", group = "Changed" },
+    { message = "^build", group = "Changed" },
     { message = "^docs", group = "Documentation" },
     { message = "^style", skip = true },
     { message = "^test", skip = true },
     { message = "^chore", skip = true },
     { message = "^ci", skip = true },
-    { message = "^build", skip = true },
     # Non-conventional commits (legacy) — catch-all
     { message = "^[A|a]dd", group = "Added" },
     { message = "^[I|i]ntroduce", group = "Added" },
