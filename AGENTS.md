@@ -222,7 +222,7 @@ type(scope): description
 | `perf`     | Performance improvement        | Performance       | -            |
 | `docs`     | Documentation only             | Documentation     | -            |
 | `test`     | Adding/updating tests          | (skipped)         | -            |
-| `build`    | Build system changes           | (skipped)         | -            |
+| `build`    | Build and toolchain changes    | Changed           | -            |
 | `ci`       | CI/CD configuration            | (skipped)         | -            |
 | `chore`    | Maintenance tasks              | (skipped)         | -            |
 | `style`    | Code formatting (no logic)     | (skipped)         | -            |
